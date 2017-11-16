@@ -1,4 +1,4 @@
-Read the documentation in french : Documentation française
+Read the documentation in french : [Documentation française](/InvisibleReMedia/CodeCommander/wiki/Pour commencer)
 
 This is the first documentation of CodeCommander.
 The first documentation is written in English, but not all documentation will be written in English, but in french too.
