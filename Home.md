@@ -35,7 +35,7 @@ First, this tool uses itself. All displayed statements are realized in HTML to t
 
 At the end, i will publish CodeCommander's source files itself and it will be written with the CodeCommander tool to generate a main source code itself.
 
-## A new functionality is coming ! [Parsing](/Parsing)
+## A new functionality is coming ! [Parsing](/InvisibleReMedia/CodeCommander/wiki/Parsing)
 
 Sorry, do you know the ASP (Active Server Page) language ? Yes ?
 Then, this compiler is like ASP but not only for generate HTML code. It can generate any text.
