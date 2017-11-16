@@ -5,7 +5,7 @@ The first documentation is written in English, but not all documentation will be
 You will find here the Road Map.
 The next page you can view is written in french, Organisation du projet
 
-New functions will improve the compiler : Do multiple threads in parallel and Conversion
+New functions will improve the compiler : [Do multiple threads in parallel](/InvisibleReMedia/CodeCommander/wiki/Paralleling) and [Conversion](/InvisibleReMedia/CodeCommander/wiki/Conversion)
 
 
 
