@@ -54,7 +54,7 @@ First, you can define a single variable: it's the couple name and value.
 But, you can also define a tabular and their fields. In order to do this, you can choice a tabular dictionary variable : for example, <properties[0].myVar>.
 You can insert any expression between the brackets of this statement. But, the expression can only contains scope variables.
 
-## # Scope variables
+## Scope variables
 
 ## What are scope variables ?
 Scope variables are some variables related to the compiler. There are only available in the context of the compiler and not viewed by the user.
@@ -163,7 +163,7 @@ Another example of a template (with a loop) :
 `<end coding>`
 `<end use template>`
 
-# ## Others
+# Others
 There are three others statements which I have explored : skeleton, include, mop and package.
 
 ## Skeleton
