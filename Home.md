@@ -2,7 +2,7 @@
 This project has moved to work with Visual Studio Community 2013. The .NET version is now 4 and the build is intended for x64 platforms.
 
 # Objectives and particular purposes
-For this, please read Objectives and particular purposes (English)
+For this, please read [Objectives and particular purposes (English)](InvisibleReMedia/CodeCommander/wiki/Home/Objectives)
 Else, I've written a version in french Objectifs et particularités de ce logiciel
 
 
